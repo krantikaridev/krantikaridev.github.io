@@ -1,4 +1,9 @@
-# Keep agent docs out of the published GitHub Pages site.
+# Keep agent files out of the published GitHub Pages site.
+# scripts/checks/check.sh fails if one of these is missing.
 exclude:
   - AGENTS.md
+  - CLAUDE.md
+  - VISION.md
   - docs/
+  - scripts/
+  - tests/
