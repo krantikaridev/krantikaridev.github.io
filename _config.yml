@@ -1,0 +1,4 @@
+# Keep agent docs out of the published GitHub Pages site.
+exclude:
+  - AGENTS.md
+  - docs/
